@@ -60,7 +60,3 @@ cd frontend
 npm install
 npm start
 ```
-
----
-`w1830175` | `20200508`
-🔗 [GitHub](https://github.com/Geeth-Kanishka)
