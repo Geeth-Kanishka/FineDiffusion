@@ -20,9 +20,6 @@
 
 * 🔬 Fine-tunes **Stable Diffusion** with LoRA adapters
 * 🐾 Uses custom few-shot datasets for personalized subject training
-* 🖼️ Converts LAION aesthetics images into conditioning pairs with OpenCV
-* 📈 Achieved a **CLIP Score of 71.15** for the final model
-* 🧪 All training pipelines are tested in **Kaggle** and **Google Colab**
 * ☁️ Model hosted using **Hugging Face inference endpoints**
 
 ---
